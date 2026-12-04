@@ -13,8 +13,8 @@ export {
     IReduxLogout,
     IAuthResponse,
     IAuthUser,
-    } from './interfaces/auth.interface';
-export { IBuyerDocument, IReduxBuyer } from './interfaces/buyer.interface';
+    } from './auth.interface';
+export { IBuyerDocument, IReduxBuyer } from './buyer.interface';
 export {
     IConversationDocument,
     IMessageDocument,
@@ -23,7 +23,7 @@ export {
     IChatSellerProps,
     IChatBuyerProps,
     IChatMessageProps,
-} from './interfaces/chat.interface';
+} from './chat.interface';
 export {
     GigType,
     ICreateGig,
@@ -35,7 +35,7 @@ export {
     IGigViewReviewsProps,
     IGigInfo,
     IGigTopProps,
-} from './interfaces/gig.interface';
+} from './gig.interface';
 export {
     IOrderNotifcation,
     IOffer,
@@ -45,14 +45,14 @@ export {
     IOrderReview,
     IOrderMessage,
     IOrderDocument,
-} from './interfaces/order.interface';
+} from './order.interface';
 export {
     IReviewMessageDetails,
     IRatingTypes,
     IRatingCategories,
     IRatingCategoryItem,
     IReviewDocument,
-} from './interfaces/review.interface';
+} from './review.interface';
 export {
     ISearchResult,
     IHitsTotal,
@@ -60,7 +60,7 @@ export {
     IQueryString,
     ITerm,
     IPaginateProps,
-} from './interfaces/search.interface';
+} from './search.interface';
 export {
     SellerType,
     ILanguage,
@@ -68,9 +68,9 @@ export {
     IEducation,
     ICertificate,
     ISellerDocument,
-} from './interfaces/seller.interface';
-export { IEmailLocals } from './interfaces/email.interface';
-export { uploads, videoUpload } from './interfaces/cloudinary-upload';
+} from './seller.interface';
+export { IEmailLocals } from './email.interface';
+export { uploads, videoUpload } from './cloudinary-upload';
 export {
     IErrorResponse,
     IError,
@@ -81,13 +81,13 @@ export {
     FileTooLargeError,
     ServerError,
     ErrnoException
-} from './interfaces/error-handler';
-export { verifyGatewayRequest } from './interfaces/gateway-middleware';
-export { winstonLogger } from './interfaces/logger';
+} from './error-handler';
+export { verifyGatewayRequest } from './gateway-middleware';
+export { winstonLogger } from './logger';
 export {
     firstLetterUppercase,
     lowerCase,
     toUpperCase,
     isEmail,
     isDataURL
-} from './interfaces/helpers';
+} from './helpers';
